@@ -1,11 +1,11 @@
 {
-    "version":  "0.1.8",
-    "notes":  "New Home page: recent folders and a shuffled feed of older references to get you started. Denser gallery, and the inspector now slides in only when you select something. AI Search: find references by describing them in English, right on your computer. The browser extension shows a Save button on images and videos and records streamed videos that cannot be downloaded. Interface scale in Settings \u003e Appearance. Updating from 0.1.7 or earlier: this update cannot install itself. Download Equinoia from equinoia.com and run the installer; your libraries and settings are kept.",
-    "pub_date":  "2026-11-30T17:43:45Z",
+    "version":  "0.1.9",
+    "notes":  "Built-in browser: saved links open right inside Equinoia and websites remember your sign-ins. Picture in Picture keeps a page on top of your other apps. Page tools: eyedropper with a magnifier, composition grids and screenshots to the library. Trash empties itself after 7 days. Sidebar sections can be hidden. Home greets you by name. No more welcome splash; Find Duplicates was removed.",
+    "pub_date":  "2026-11-30T19:48:08Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMEtpT08yOFQ3K2VEb25Gb0xhd2pRNjVVSzdvTzVsMytvMjhhK0I0MDREUkh5TDAyZVJHbE5TaXZneWhIMFZtU0RJV3R2U2RtSjVvQS9YWkEzaDdLVFhKaDQ4ZGRZYVFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDYwNjI1CWZpbGU6RXF1aW5vaWFfMC4xLjhfeDY0LXNldHVwLmV4ZQpuekk3YkNSR1hKNzhTS0krbnJ2Vms5aWFpVmIyendScUZZMzd2bVZ4Qlg5TCs3bHR5T05uTUZiQ3RLaVdxZlZ4RVFYOEt4OTB2aFkxLzFTREtiQ2NBUT09Cg==",
-                                             "url":  "https://github.com/mentanole/equinoia.com/releases/download/v0.1.8/Equinoia_0.1.8_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMEtpT08yOFQ3K2VDY2E4TXhhcWNPMkZmMWZ0cmVMR2pJTWtWZjdyZlEvY0Q0Ylo4b1RtWGNaQkNoeGxrc3M3K0xuRHRST2ZKQU9HVHQ4ZEQzc3BpenZ1YWNrWXhDTndRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDY4MDg4CWZpbGU6RXF1aW5vaWFfMC4xLjlfeDY0LXNldHVwLmV4ZQpMYmZOZCtLUnVDVEd5Q3JyTmdTWDJCNWZRWUlOaHl2ckI5UVRpTVZjVGsvMjdtY21UbEg3dlZWbkR1bEVTVUJqbUxwMjZ0NUIwdjlUUXNKVTFJSHFBUT09Cg==",
+                                             "url":  "https://github.com/mentanole/equinoia.com/releases/download/v0.1.9/Equinoia_0.1.9_x64-setup.exe"
                                          }
                   }
 }
