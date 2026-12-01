@@ -1,11 +1,11 @@
 {
-    "version":  "0.2.0",
-    "notes":  "Covers for saved links: sites that don\u0027t share a preview now show their name instead of a blank card, and Tools - Set as Cover in the built-in browser turns what you see into the preview. Back and Forward buttons next to the folder title, and the side buttons of your mouse work too. The list of changes in Settings - About is folded into one card. Fixed doubled icons in the page tools.",
-    "pub_date":  "2026-11-30T21:05:20Z",
+    "version":  "0.2.1",
+    "notes":  "Equinoia uses less memory while it is minimized or hidden in the tray, and while the built-in browser is collapsed.",
+    "pub_date":  "2026-12-01T13:21:10Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMEtpT08yOFQ3K2R0YkkwOE9IOVVzVGlSMENXeXNueWhDc0hIQjhzaUtEN2xtSWtOeHRQSnVPR1hDNFhZQmJHdGdXYXZpMkQ5bmNwZEpLTE9wVGJLRGRpRXRzR0ZjOWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDcyNzIwCWZpbGU6RXF1aW5vaWFfMC4yLjBfeDY0LXNldHVwLmV4ZQpYeFRiVVQxNVZxdmZSWkJWZTVjOGFmUllyeTlLSlRmcFAvQkQ0TWtSY2o0UVBEbzdTK0s4Zi84b1BrK1J3RVZQdTdsNGVYREhRbnJhSU1VMlh1UHdCdz09Cg==",
-                                             "url":  "https://github.com/mentanole/equinoia.com/releases/download/v0.2.0/Equinoia_0.2.0_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMEtpT08yOFQ3K1FNTi94QVcvckxrQWFXaGxnVUEwa00reTVQK3dlUjFPdG1DdnZrNUM0L29jNENYbGFRUzNZUVdIMVBadnVBS0pEdk50d09mK1E2NnpmQm0vVmlteFF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTMxMjcwCWZpbGU6RXF1aW5vaWFfMC4yLjFfeDY0LXNldHVwLmV4ZQpwbnh6QlBYWThQOTBsSCtSTGovcnJqczJzVWZZODFFWWFGRWNsZGpUL2ZLdGtvR0NOTkN0d0xJM0hOVUpMMWp4eERqNTNla0FzYnk1aENuZjhCOHZCQT09Cg==",
+                                             "url":  "https://github.com/mentanole/equinoia.com/releases/download/v0.2.1/Equinoia_0.2.1_x64-setup.exe"
                                          }
                   }
 }
