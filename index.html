@@ -11,25 +11,6 @@
 </head>
 <body>
 
-<script>
-  if (sessionStorage.getItem('eq-intro-seen') || matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    document.documentElement.classList.add('no-intro');
-  } else {
-    sessionStorage.setItem('eq-intro-seen', '1');
-  }
-</script>
-
-<div id="intro" aria-hidden="true">
-  <canvas class="intro-hands" id="intro-hands"></canvas>
-  <div class="intro-stage">
-    <div class="intro-impact"></div>
-  </div>
-  <div class="intro-app">
-    <img src="assets/intro-app.jpg" alt="" loading="lazy" width="1920" height="1080">
-    <p class="intro-app-phrase">All your references.<br><span>Found in under a second.</span></p>
-  </div>
-</div>
-
 <a class="skip-link" href="#main">Skip to content</a>
 
 <header class="nav" id="nav">
@@ -57,195 +38,85 @@
   </div>
 
   <div class="mobile-menu" id="mobileMenu">
-    <a href="#features">Features</a>
-    <a href="#privacy">Your files</a>
+    <a href="#how">How it works</a>
     <a href="#pricing">Pricing</a>
     <a href="#faq">FAQ</a>
     <a href="#download" class="btn btn-primary" style="margin-top:8px;">Download free trial</a>
   </div>
 </header>
 
-<nav class="side-switcher" id="sideSwitcher" aria-label="Section navigation">
-  <ul class="side-switcher-track" id="sideSwitcherTrack">
-    <li data-target="hero"><a href="#hero">Home</a></li>
-    <li data-target="features"><a href="#features">Features</a></li>
-    <li data-target="privacy"><a href="#privacy">Your files</a></li>
-    <li data-target="pricing"><a href="#pricing">Pricing</a></li>
-    <li data-target="faq"><a href="#faq">FAQ</a></li>
-  </ul>
-</nav>
-
 <main id="main">
 
   <!-- HERO -->
-  <section class="hero" id="hero">
-    <canvas id="hero-sphere" class="hero-sphere" aria-hidden="true"></canvas>
-    <div class="hero-content reveal">
-      <h1>Next level creativity comes true.</h1>
-      <p class="hero-sub">Drag in images and screenshots from anywhere, tag them as you go, and find any one in under a second.</p>
+  <section class="p-hero" id="hero">
+    <h1>All your references.<span>Found in under a second.</span></h1>
+    <p class="p-sub">A fast, local-first reference manager for Windows. Drag in anything, tag it as you go, and find it before you finish typing.</p>
+    <div class="p-ctas">
+      <a href="#download" class="btn btn-primary">Download free trial</a>
+      <a href="#pricing" class="btn btn-ghost">Buy once · $11.99 <s>$19.99</s></a>
     </div>
-  </section>
+    <p class="p-meta">100 references free, no time limit · Windows 10 &amp; 11 · Your files stay on your disk</p>
 
-  <!-- LOGOS / TRUST STRIP -->
-  <section class="strip">
-    <div class="strip-inner">
-      <span>Built for people who collect visually:</span>
-      <span class="strip-item">Product &amp; UI designers</span>
-      <span class="strip-item">Illustrators</span>
-      <span class="strip-item">Art directors</span>
-      <span class="strip-item">Photographers</span>
-      <span class="strip-item">Motion &amp; game artists</span>
-    </div>
-  </section>
-
-  <!-- FEATURE 1 -->
-  <section class="feature-row" id="features">
-    <div class="feature-copy reveal">
-      <p class="kicker">Capture</p>
-      <h2>Drop it in from wherever you found it.</h2>
-      <p>Drag a file straight off your desktop, capture any area of your screen, or pull a whole folder in at once. Equinoia reads the image, keeps its original file, and grabs the source URL when there is one, so you always know where something came from, months later.</p>
-      <ul class="check-list">
-        <li>Drag &amp; drop from your browser or Explorer</li>
-        <li>Right-click any image or video on a web page with the browser extension</li>
-        <li>Bulk import a folder of thousands of files in one go</li>
-        <li>Keeps dimensions, colors, and the source link automatically</li>
-      </ul>
-    </div>
-    <div class="feature-visual reveal">
-      <div class="import-card">
-        <div class="import-source">
-          <div class="browser-chrome">
-            <div class="browser-dots"><span></span><span></span><span></span></div>
-            <div class="browser-url">example.com/inspiration/…</div>
-          </div>
-          <div class="browser-thumb" style="--h:24;--h2:200;"></div>
+    <div class="p-window-wrap" id="heroWindow">
+      <div class="p-window" role="img" aria-label="Equinoia app: typing in search instantly filters a library of visual references">
+        <div class="p-search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <span class="p-search-text"></span><span class="p-caret" hidden></span>
         </div>
-        <div class="import-arrow">
-          <svg width="34" height="18" viewBox="0 0 34 18" fill="none"><path d="M0 9H32M32 9L24 1M32 9L24 17" stroke="currentColor" stroke-width="1.6"/></svg>
-        </div>
-        <div class="import-target">
-          <div class="target-icon">
-            <svg width="20" height="20" viewBox="0 0 22 22" fill="none">
-              <rect x="1" y="1" width="9" height="9" rx="2" fill="currentColor"/>
-              <rect x="12" y="1" width="9" height="9" rx="2" fill="currentColor" opacity="0.4"/>
-              <rect x="1" y="12" width="9" height="9" rx="2" fill="currentColor" opacity="0.4"/>
-              <rect x="12" y="12" width="9" height="9" rx="2" fill="currentColor"/>
-            </svg>
-          </div>
-          <span>Saved to Moodboards</span>
-        </div>
+        <p class="p-status"></p>
+        <div class="p-results"><div class="p-grid"></div></div>
       </div>
     </div>
   </section>
 
-  <!-- FEATURE 2 -->
-  <section class="feature-row reverse">
-    <div class="feature-copy reveal">
-      <p class="kicker">Organize</p>
-      <h2>Tag it once. Filter it a hundred ways.</h2>
-      <p>Colors, nested folders, and tags that autocomplete as you type. Combine any of them to slice a library instantly. Type <code>#grain</code> <code>dark-ui</code> and Equinoia narrows 12,000 references down to the eleven that matter, before you finish typing.</p>
-      <ul class="check-list">
-        <li>Nested folders and smart, rule-based collections</li>
-        <li>Multi-select tagging across hundreds of files at once</li>
-        <li>Color and palette search, down to "that teal one"</li>
-        <li>Keyboard-first: Ctrl+Space jumps to search</li>
-      </ul>
+  <!-- HOW IT WORKS -->
+  <section class="p-how" id="how" aria-labelledby="howTitle">
+    <div class="p-how-head">
+      <p class="kicker">How it works</p>
+      <h2 id="howTitle">From anywhere to found, in three moves.</h2>
     </div>
-    <div class="feature-visual reveal">
-      <div class="palette-mock">
-        <div class="palette-input">
-          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.6" y2="16.6"/></svg>
-          <span>grain dark-ui</span>
-          <span class="cursor"></span>
-        </div>
-        <div class="palette-results">
-          <div class="palette-row">
-            <span class="tile t-texture" style="width:34px;height:34px;border-radius:6px;flex:none;"></span>
-            <span class="pr-name">Noise_grain_08.png</span>
-            <span class="pr-tag">grain</span><span class="pr-tag">dark-ui</span>
+    <div class="p-how-grid">
+      <div class="p-how-copy">
+        <article class="p-step" data-step="capture">
+          <span class="p-step-num">01 · CAPTURE</span>
+          <h3>Drop it in from wherever you found it.</h3>
+          <p>Drag a file off your desktop, right-click any image in your browser with the Equinoia extension, or press <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>S</kbd> to grab a piece of your screen. The original file and its source link come along.</p>
+        </article>
+        <article class="p-step" data-step="organize">
+          <span class="p-step-num">02 · ORGANIZE</span>
+          <h3>Tag it once. Filter it a hundred ways.</h3>
+          <p>Tags autocomplete as you type, folders nest, and colors are read automatically. Ten seconds of tagging now saves ten minutes of digging later.</p>
+        </article>
+        <article class="p-step" data-step="find">
+          <span class="p-step-num">03 · FIND</span>
+          <h3>Type two letters. It’s already there.</h3>
+          <p>Every keystroke filters the whole library instantly, so 12,000 references feel like twelve. No spinner, no cloud round-trip: it all lives on your disk.</p>
+        </article>
+      </div>
+      <div class="p-how-stage" id="howWindow">
+        <div class="p-window" role="img" aria-label="Equinoia app showing the capture, tag and search steps">
+          <div class="p-search">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <span class="p-search-text"></span><span class="p-caret" hidden></span>
           </div>
-          <div class="palette-row">
-            <span class="tile t-shot" style="--h:210;--h2:20;width:34px;height:34px;border-radius:6px;flex:none;"></span>
-            <span class="pr-name">app_dark_v3.jpg</span>
-            <span class="pr-tag">dark-ui</span><span class="pr-tag">grain</span>
-          </div>
-          <div class="palette-row">
-            <span class="tile t-shot" style="--h:250;--h2:280;width:34px;height:34px;border-radius:6px;flex:none;"></span>
-            <span class="pr-name">editorial_grid.png</span>
-            <span class="pr-tag">grain</span>
-          </div>
-          <div class="palette-count">11 of 12,406 references</div>
+          <p class="p-status"></p>
+          <div class="p-results"><div class="p-grid"></div></div>
+          <div class="p-drop">Drop to import</div>
+          <div class="p-toast">Saved to All References <span>· from behance.net</span></div>
+          <div class="p-tagpop"><div class="p-tagpop-input"></div><ul><li>#3d</li><li>#3d render</li><li>#product</li></ul></div>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- STATS -->
-  <section class="stats">
-    <div class="stats-head reveal">
-      <h2>Native software, not a web page pretending to be one.</h2>
-      <p>Equinoia is a real Windows application. It opens instantly, indexes locally, and never phones home to render your own files.</p>
-    </div>
-    <div class="stats-grid">
-      <div class="stat reveal">
-        <span class="stat-num">&lt;50ms</span>
-        <span class="stat-label">To filter 30,000 references</span>
-      </div>
-      <div class="stat reveal">
-        <span class="stat-num">0</span>
-        <span class="stat-label">Accounts required to use it</span>
-      </div>
-      <div class="stat reveal">
-        <span class="stat-num">100%</span>
-        <span class="stat-label">Works with wifi off</span>
-      </div>
-      <div class="stat reveal">
-        <span class="stat-num">100</span>
-        <span class="stat-label">References free, no time limit</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- PRIVACY / DARK -->
-  <section class="privacy" id="privacy">
-    <div class="privacy-inner">
-      <div class="privacy-copy reveal">
-        <p class="kicker kicker-light">Your files</p>
-        <h2>It's a folder, not a black box.</h2>
-        <p>Every library Equinoia creates is a plain folder on your drive: your original files, their thumbnails, and one small index file. Move it, back it up with your own tools, or open the images directly in any other app. Nothing about your collection is locked to us.</p>
-        <ul class="check-list check-list-light">
-          <li>Libraries live on your disk as regular folders</li>
-          <li>No cloud sync, no upload step, no waiting</li>
-          <li>Full offline mode, including on a flight</li>
-          <li>Back up a whole library to one file and restore it on another computer</li>
-        </ul>
-      </div>
-      <div class="filetree reveal">
-        <div class="filetree-header">
-          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7Z"/></svg>
-          D:\References\Design Inspiration
-        </div>
-        <ul class="filetree-list">
-          <li><span class="ft-icon ft-folder"></span> images <span class="ft-meta">1,284 files</span></li>
-          <li class="ft-nested"><span class="ft-icon ft-img"></span> editorial_grid_04.png</li>
-          <li class="ft-nested"><span class="ft-icon ft-img"></span> app_dark_v3.jpg</li>
-          <li class="ft-nested"><span class="ft-icon ft-img"></span> noise_grain_08.png</li>
-          <li><span class="ft-icon ft-folder"></span> videos <span class="ft-meta">37 files</span></li>
-          <li><span class="ft-icon ft-folder"></span> thumbnails <span class="ft-meta">1,321 files</span></li>
-          <li><span class="ft-icon ft-db"></span> references.db <span class="ft-meta">4.2 MB</span></li>
-        </ul>
       </div>
     </div>
   </section>
 
   <!-- PRICING -->
   <section class="pricing" id="pricing">
-    <div class="pricing-head reveal">
+    <div class="pricing-head">
       <h2>One price. No subscription.</h2>
       <p>Try every feature free, with no time limit, for up to 100 references. If it earns a place in your workflow, pay once and keep it.</p>
     </div>
     <div class="pricing-grid">
-      <div class="price-card reveal" id="download">
+      <div class="price-card" id="download">
         <p class="price-name">Free trial</p>
         <p class="price-amount">$0<span class="price-period">no time limit</span></p>
         <p class="price-sub">Every feature, up to 100 references, no account</p>
@@ -257,7 +128,7 @@
           <li>Windows 10 &amp; 11 (64-bit)</li>
         </ul>
       </div>
-      <div class="price-card price-card-highlight reveal">
+      <div class="price-card price-card-highlight">
         <p class="price-ribbon">Launch price · first 100 copies</p>
         <p class="price-name">Personal license</p>
         <p class="price-amount">$11.99<span class="price-period"><s>$19.99</s> one-time</span></p>
@@ -277,10 +148,10 @@
 
   <!-- FAQ -->
   <section class="faq" id="faq">
-    <div class="faq-head reveal">
+    <div class="faq-head">
       <h2>Frequently asked</h2>
     </div>
-    <div class="faq-list reveal">
+    <div class="faq-list">
       <details class="faq-item" open>
         <summary>What happens when I reach 100 references in the trial?<span class="chevron">⌄</span></summary>
         <div class="faq-body">Equinoia keeps working: you can still open, tag, search and browse everything you saved. You just can't add new references until you enter a license key (or delete a few). Your files stay exactly where they are on your disk and are never deleted, and a key unlocks everything instantly, with nothing to reinstall.</div>
@@ -310,10 +181,10 @@
 
   <!-- FINAL CTA -->
   <section class="cta-band">
-    <div class="cta-inner reveal">
+    <div class="cta-inner">
       <h2>Stop losing track of what inspired you.</h2>
       <p>Install it, drag in the folder you already have, and see how it feels in under five minutes.</p>
-      <div class="hero-actions" style="justify-content:center;">
+      <div class="cta-actions">
         <a href="#download" class="btn btn-primary btn-lg">Download free trial</a>
         <a href="#pricing" class="btn btn-outline-light btn-lg">Buy license · $11.99</a>
       </div>
@@ -341,8 +212,7 @@
     <div class="footer-cols">
       <div class="footer-col">
         <p class="footer-heading">Product</p>
-        <a href="#features">Features</a>
-        <a href="#privacy">Your files</a>
+        <a href="#how">How it works</a>
         <a href="#pricing">Pricing</a>
         <a href="https://github.com/mentanole/equinoia.com/releases/latest" data-download>Download</a>
       </div>

@@ -145,22 +145,11 @@ components:
     shadow: "none (border only, per {colors.line})"
     rounded: 14px
     note: "The hero's signature visual — a fake app titlebar + sidebar + masonry tile grid. Now nested inside hero-frame rather than floating on its own, so it sits on {colors.bg} (recessed) instead of {colors.paper} (would blend into the frame) and carries no shadow of its own. The chrome (titlebar, sidebar, cards) is monochrome; the tile CONTENT (photo gradients, palette swatches, texture) stays in real color deliberately, representing the user's actual colorful reference library inside the app."
-  intro-overlay:
-    backgroundColor: "{colors.dark-bg}"
-    textColor: "{colors.ink}"
-    typography: "{typography.display-*} via --font-display for the phrase"
-    note: "Fixed, full-viewport overlay on true black above everything. Hands = ~7k dots sampled from assets/intro-hands.png on a canvas (depth from brightness), drawn by js/main.js and clocked off the canvas's CSS fade animation. Hands fade in 0–0.9s, start rolled over and turn counter-clockwise to open the wrist 0.2–1.9s, approach 0.6–2.6s, touch at 2.6s (single soft radial pulse + 0.3s shake), hands blur out while the app window (assets/intro-app.jpg, exported from the Figma file 'Новый проект', frame 'Equinoia — All References (Empty)') scales out of the touch point; phrase replaces the mockup's empty state. JS only ends it at 5.6s, or on click/keypress. Once per session (sessionStorage); skipped entirely for prefers-reduced-motion."
-  feature-card-visual:
-    backgroundColor: "{colors.paper}"
-    border: "1px solid {colors.line}"
-    rounded: l
-    shadow: "{shadows.card}"
-    note: "import-card, palette-mock — small product-chrome illustrations paired with each feature row."
-  stat-tile:
-    backgroundColor: "{colors.paper}"
-    border: "1px solid {colors.line-soft}"
-    rounded: m
-    numberTypography: "{typography.display-number}"
+  live-app-window:
+    backgroundColor: "#0b0b0b + assets/app-shell.jpg"
+    rounded: 14px
+    shadow: "off-white glow + {shadows.window}"
+    note: ".p-window in the hero and the How it works section. The shell is a Figma export (frame 'Equinoia — All References (Filled)'); the search box, status line and card grid are live HTML laid over it, sized in --u (one Figma pixel of the 1920px frame) via container query units. Card thumbnails live in assets/refs/. js/main.js drives the hero's typing loop and the three scroll steps (capture, tag, find)."
   price-card:
     backgroundColor: "{colors.paper}"
     border: "1px solid {colors.line}"
@@ -170,14 +159,10 @@ components:
     borderColor: "{colors.accent}"
     shadow: "0 1px 2px rgba(0,0,0,0.3), 0 24px 48px -20px rgba(243,242,238,0.14)"
     note: "Featured plan is signaled by an off-white ribbon + border + soft white glow, not a color/surface inversion."
-  dark-panel:
-    backgroundColor: "{colors.dark-bg}"
-    textColor: "{colors.cream}"
-    note: "privacy section — true black, a step darker than the page's base {colors.bg}, faint white radial glow at low opacity, holds a fake filetree card (dark-bg-alt)."
   cta-band:
     backgroundColor: "{colors.dark-bg}"
     textColor: "{colors.cream}"
-    note: "Final CTA reuses {colors.dark-bg} (true black), the same deepest tone as the privacy section — the page's two 'punctuation' moments, not adjacent to each other so the repetition reads as a deliberate device, not a rhythm break."
+    note: "Final CTA on true black, a step darker than the page's base {colors.bg}: the page's closing 'punctuation' moment."
   faq-item:
     backgroundColor: "{colors.paper}"
     border: "1px solid {colors.line}"
@@ -216,25 +201,21 @@ substituting it in for the system-font keywords on Apple devices.
 
 The page alternates surfaces for pacing, now all dark, distinguished by
 value rather than hue:
-1. **Base dark canvas** (`{colors.bg}`) — hero, feature rows, stats
-2. **Elevated dark cards** (`{colors.paper}`) — the app-window mockup, feature visuals, stat tiles, price cards, FAQ items
-3. **True black** (`{colors.dark-bg}`) — the privacy section and the final CTA band, the page's two darkest "punctuation" moments
+1. **Base dark canvas** (`{colors.bg}`) — hero, How it works, pricing, FAQ
+2. **Elevated dark cards** (`{colors.paper}`) — price cards, FAQ items
+3. **True black** (`{colors.dark-bg}`) — the final CTA band
 4. **Soft dark** (`{colors.bg-alt}`) — footer
 
-## Intro
+## Hero: the product is the site
 
-A once-per-session overlay on true black, riffing on Michelangelo's
-*Creation of Adam*: two hands built from dots (like the hero sphere) fade in, turn counter-clockwise to open the wrist, drift together, and touch; a
-single soft pulse marks the contact, then the Equinoia app window
-(exported from the Figma file "Новый проект") bursts out of the touch
-point with "All your references. / Found in under a second." in place
-of its empty state. Total ~6s, skippable by click or keypress, skipped
-entirely under `prefers-reduced-motion`. A synchronous inline script
-at the top of `<body>` sets `html.no-intro` before first paint on
-repeat views. The timeline is CSS keyframes in `css/styles.css` (`#intro`
-block); `js/main.js` draws the particle hands on that clock and ends
-the intro. Keep the impact to one
-soft pulse — no repeated flashes.
+The page opens on the real app. A centered headline ("All your
+references. / Found in under a second.") and CTAs sit above a live
+Equinoia window that tilts up into place, then types searches into
+its own search box and filters the card grid on every keystroke.
+Below it, "How it works" pins a second window while three steps scroll
+past (capture → tag → find), each replaying its moment in the window.
+Under `prefers-reduced-motion` both windows render their final state
+with no animation.
 
 ## Logo mark
 
@@ -278,7 +259,6 @@ mark) when redesigning, and don't reintroduce color into it.
 - Keep the accent achromatic — off-white for emphasis, never a hue, anywhere in the site chrome.
 - Let the app-window mockup's tile content stay colorful; it's the intentional single exception, not a loophole to widen.
 - Use Fraunces for anything that needs to feel like a headline or a "big number" (price, stat); use the system-sans body stack for everything else.
-- Alternate base-dark → elevated-card → true-black → soft-dark for section pacing; the two true-black sections (privacy, final CTA) are not adjacent, so reusing the same tone for both reads as a deliberate bookend, not a mistake.
 - Reuse the existing radius scale (`{rounded.s..xl}`, plus `pill`) instead of introducing new radii.
 - When pairing an off-white background with text (buttons, ribbons), always use a dark text color (`{colors.bg}`), never white-on-white.
 
@@ -287,8 +267,7 @@ mark) when redesigning, and don't reintroduce color into it.
 - Don't desaturate the mockup's tile content to "match" the monochrome shell; the contrast is the point.
 - Don't copy another product's exact typeface, color values, or logo mark onto this site, even structurally-similar ones — Fraunces, the system-sans body stack, and the 2×2 mark are Equinoia's own identity.
 - Don't add colored/tinted shadows; all elevation on the dark canvas is black-based, with an off-white glow reserved for the one "featured" moment (price-card-highlight).
-- Don't replay the intro overlay more than once per session, and always keep it skippable.
-- Don't add full-screen flashes or strobing to the intro (or any future full-screen animation) — a large-area synchronized flash is a genuine photosensitive-seizure risk, not just a taste concern.
+- Don't add full-screen flashes or strobing to any full-screen animation — a large-area synchronized flash is a genuine photosensitive-seizure risk, not just a taste concern.
 - Don't try to embed "SF Pro" as a downloadable web font file; Apple's license doesn't permit it. The system-font stack (`-apple-system`, `BlinkMacSystemFont`) is the only correct way to render it on the web.
 - Don't extend the hero-frame's rounded-card treatment to other sections without being asked; it was scoped deliberately to the hero when adapting a reference site's layout. Feature rows, pricing, FAQ, etc. keep their existing flat/card patterns.
 
