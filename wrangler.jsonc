@@ -1,0 +1,11 @@
+{
+  // Static site on Cloudflare Workers: no build step, no Worker script.
+  // The repo root is the site; .assetsignore lists what gets published.
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "equinoia",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./"
+  }
+}

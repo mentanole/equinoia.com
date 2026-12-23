@@ -1,0 +1,11 @@
+# allowlist: publish only the site itself, never repo docs or tooling
+/*
+!/index.html
+!/privacy.html
+!/privacy-clipper.html
+!/terms.html
+!/refund.html
+!/assets
+!/css
+!/js
+!/updates
