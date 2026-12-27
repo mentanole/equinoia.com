@@ -1,11 +1,11 @@
 {
-    "version":  "0.2.1",
-    "notes":  "Equinoia uses less memory while it is minimized or hidden in the tray, and while the built-in browser is collapsed.",
-    "pub_date":  "2026-12-01T13:21:10Z",
+    "version":  "0.2.2",
+    "notes":  "Drag an image on a web page onto an Equinoia folder with the updated browser extension, a cleaner gallery, and a fix for the library menu being cut off in a narrow sidebar.",
+    "pub_date":  "2026-12-27T19:59:23Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMEtpT08yOFQ3K1FNTi94QVcvckxrQWFXaGxnVUEwa00reTVQK3dlUjFPdG1DdnZrNUM0L29jNENYbGFRUzNZUVdIMVBadnVBS0pEdk50d09mK1E2NnpmQm0vVmlteFF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTMxMjcwCWZpbGU6RXF1aW5vaWFfMC4yLjFfeDY0LXNldHVwLmV4ZQpwbnh6QlBYWThQOTBsSCtSTGovcnJqczJzVWZZODFFWWFGRWNsZGpUL2ZLdGtvR0NOTkN0d0xJM0hOVUpMMWp4eERqNTNla0FzYnk1aENuZjhCOHZCQT09Cg==",
-                                             "url":  "https://github.com/mentanole/equinoia.com/releases/download/v0.2.1/Equinoia_0.2.1_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMEtpT08yOFQ3K2UyU2VJRWgrMWVXSzB3eHZiRFBham44S2VTYTR6bDBPNEY0SnJyRTN5UDF5V1hLQzAvM0xSVTE2YlNCekZ4WmlkMDVwYUtzUnFlandVRU80ampSWnc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDAxNTYzCWZpbGU6RXF1aW5vaWFfMC4yLjJfeDY0LXNldHVwLmV4ZQpGOFhmOEJQLzU0M0hzWEVsYnN5RVU3LzNPUjk0OTk5RTJJV01ycHBmWlZjWFZNRDFhaWlOMTdVVVRpaHJ0T0FOTUVQYWdodkJ2MXYvbUhOOHgwTmlDdz09Cg==",
+                                             "url":  "https://github.com/mentanole/equinoia.com/releases/download/v0.2.2/Equinoia_0.2.2_x64-setup.exe"
                                          }
                   }
 }
