@@ -1,11 +1,20 @@
 {
-  // Static site on Cloudflare Workers: no build step, no Worker script.
+  // Static site on Cloudflare Workers, no build step.
   // The repo root is the site; .assetsignore lists what gets published.
+  // worker/index.js only handles /api/*: it emails license keys after a purchase.
   "$schema": "https://unpkg.com/wrangler/config-schema.json",
   "name": "equinoia",
+  "main": "worker/index.js",
   "compatibility_date": "2026-12-01",
   "workers_dev": true,
   "assets": {
-    "directory": "./"
+    "directory": "./",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  "observability": { "enabled": true },
+  "vars": {
+    // Public half of the license key pair, same as the first entry of PUBLIC_KEYS_B64 in the app.
+    "LICENSE_PUBLIC_KEY": "c4cdlnGE1rweE1voLZIhpuOhuZnzabV5cxnDSI7v0fU="
   }
 }
