@@ -15,6 +15,6 @@
   "observability": { "enabled": true },
   "vars": {
     // Public half of the license key pair, same as the first entry of PUBLIC_KEYS_B64 in the app.
-    "LICENSE_PUBLIC_KEY": "c4cdlnGE1rweE1voLZIhpuOhuZnzabV5cxnDSI7v0fU="
+    "LICENSE_PUBLIC_KEY": "/bgqppeZ4WGlQo19K3Hs248jPw0F6IWT1QcERDfSVog="
   }
 }
