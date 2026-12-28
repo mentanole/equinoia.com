@@ -746,6 +746,4 @@ section{ padding: 0; }
 }
 .legal-foot a:hover{ color: var(--ink); }
 
-/* buy button until checkout is connected */
-.btn[aria-disabled="true"]{ opacity: 0.55; pointer-events: none; }
 .pricing-footnote a{ color: var(--ink-soft); text-decoration: underline; text-underline-offset: 3px; }
