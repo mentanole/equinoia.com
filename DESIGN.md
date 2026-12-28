@@ -219,12 +219,14 @@ with no animation.
 
 ## Logo mark
 
-A 2×2 grid of rounded squares (`logo-mark` SVG in the nav): top-left
-and bottom-right squares solid `currentColor` (now off-white, was
-terracotta), top-right and bottom-left at 35-40% opacity. Paired with
-the "Equinoia" wordmark in Fraunces 600. This is the site's own mark —
-do not substitute a different glyph system (e.g. an asterisk/spike
-mark) when redesigning, and don't reintroduce color into it.
+The "e+o" mark, one continuous line: an "e" that runs into an "o", with a
+diagonal stroke. It is the same mark as the app icon (source:
+`branding/logo-mark.svg` in the app repository). In the nav and footer
+it is an inline `logo-mark` SVG drawn in `currentColor` with a 28-unit
+stroke so it stays readable at 20-22px; `assets/favicon.svg` is the
+white mark on a black square. Paired with the "Equinoia" wordmark in
+Fraunces 600. Do not substitute a different glyph when redesigning, and
+don't introduce color into it.
 
 ## Colors
 
@@ -265,7 +267,7 @@ mark) when redesigning, and don't reintroduce color into it.
 ### Don't
 - Don't introduce a second saturated accent color anywhere in the chrome; `{colors.teal}` stays a desaturated one-off, not a second brand color.
 - Don't desaturate the mockup's tile content to "match" the monochrome shell; the contrast is the point.
-- Don't copy another product's exact typeface, color values, or logo mark onto this site, even structurally-similar ones — Fraunces, the system-sans body stack, and the 2×2 mark are Equinoia's own identity.
+- Don't copy another product's exact typeface, color values, or logo mark onto this site, even structurally-similar ones — Fraunces, the system-sans body stack, and the "e+o" mark are Equinoia's own identity.
 - Don't add colored/tinted shadows; all elevation on the dark canvas is black-based, with an off-white glow reserved for the one "featured" moment (price-card-highlight).
 - Don't add full-screen flashes or strobing to any full-screen animation — a large-area synchronized flash is a genuine photosensitive-seizure risk, not just a taste concern.
 - Don't try to embed "SF Pro" as a downloadable web font file; Apple's license doesn't permit it. The system-font stack (`-apple-system`, `BlinkMacSystemFont`) is the only correct way to render it on the web.
