@@ -213,7 +213,9 @@ document.querySelectorAll('.faq-item').forEach(item => {
 
 // Direct installer download: point the download links at the latest
 // installer from updates/latest.json (the same manifest the in-app updater
-// reads). The GitHub releases page stays as the href if this fails.
+// reads). If this fails, the links keep their href: the GitHub releases page
+// or, for the header and hero buttons, the #download card. Those buttons also
+// keep scrolling to the card on phones and Macs, which cannot run the installer.
 const downloadLinks = document.querySelectorAll('[data-download]');
 if (downloadLinks.length) {
   const RELEASE_PREFIX = 'https://github.com/mentanole/equinoia.com/releases/download/';
@@ -223,7 +225,9 @@ if (downloadLinks.length) {
       const url = manifest?.platforms?.['windows-x86_64']?.url;
       if (typeof url !== 'string' || !url.startsWith(RELEASE_PREFIX)) return;
       const version = /^\d+(\.\d+)*$/.test(manifest.version) ? manifest.version : '';
+      const onWindows = navigator.userAgent.includes('Windows');
       downloadLinks.forEach((a) => {
+        if (!onWindows && a.getAttribute('href') === '#download') return;
         a.href = url;
         if (version && a.dataset.downloadLabel) {
           a.textContent = `${a.dataset.downloadLabel} · v${version}`;
