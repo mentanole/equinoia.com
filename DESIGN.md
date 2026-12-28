@@ -224,7 +224,8 @@ diagonal stroke. It is the same mark as the app icon (source:
 `branding/logo-mark.svg` in the app repository). In the nav and footer
 it is an inline `logo-mark` SVG drawn in `currentColor` with a 28-unit
 stroke so it stays readable at 20-22px; `assets/favicon.svg` is the
-white mark on a black square. Paired with the "Equinoia" wordmark in
+white mark on a black square and the source of the PNG tab icons and
+`favicon.ico` the pages use. Paired with the "Equinoia" wordmark in
 Fraunces 600. Do not substitute a different glyph when redesigning, and
 don't introduce color into it.
 
