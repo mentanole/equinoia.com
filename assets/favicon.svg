@@ -1,7 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="36 55 430 430">
-  <rect x="36" y="55" width="430" height="430" fill="#000"/>
-  <g fill="none" stroke="#fff" stroke-width="32" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M80 200H220A70 70 0 1 0 150 270H260A70 70 0 0 1 260 410A70 70 0 0 1 260 270"/>
-    <path d="M220 200L422.7 405"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="44 63 410 410">
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#fff" stroke-width="66">
+      <path d="M80 200H220A70 70 0 1 0 150 270H260A70 70 0 0 1 260 410A70 70 0 0 1 260 270"/>
+      <path d="M220 200L422.7 405"/>
+    </g>
+    <g stroke="#000" stroke-width="34">
+      <path d="M80 200H220A70 70 0 1 0 150 270H260A70 70 0 0 1 260 410A70 70 0 0 1 260 270"/>
+      <path d="M220 200L422.7 405"/>
+    </g>
   </g>
 </svg>
