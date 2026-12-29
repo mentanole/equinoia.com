@@ -1,11 +1,11 @@
 {
-    "version":  "0.2.4",
-    "notes":  "Prepared for the start of license sales: license keys are now checked against a new signing key. The contact address is now support@equinoia.com.",
-    "pub_date":  "2026-12-28T00:39:51Z",
+    "version":  "0.2.5",
+    "notes":  "The app icon follows the Windows theme. The uninstaller has the look of the app. Trim Video is readable in the light theme and shows the right start and end frames. Fixed black Action Strip frames on the canvas.",
+    "pub_date":  "2026-12-28T17:51:22Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMEtpT08yOFQ3K1dTbUdRQjJVS2lWUDlYcFlzM1RzSldLQ2xlWVFxdW4xajRKcEJwRVhVWUNMK2RqT2kyeU9qR3QwRDB4bWRYVll2eEw1dHVSeHNqL1NtNHJiNjV5R2c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDE4MzkxCWZpbGU6RXF1aW5vaWFfMC4yLjRfeDY0LXNldHVwLmV4ZQpOMFJhYitMTnMyS0xSeFFDTXNhZ1FaS0ZOeEZhMUdrYWViUVpYL1NCUTByOVFvODYvZXBRYVBMQ3paVG9ZRW9JcndNdFEyYldBU3RxNHRIS2VEd3BDdz09Cg==",
-                                             "url":  "https://github.com/mentanole/equinoia.com/releases/download/v0.2.4/Equinoia_0.2.4_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMEtpT08yOFQ3K1UzTEwxVUx2UmZjelR4Q2VqUFZFT2pIVWNVSHhnTVdxbkdSL2thYTRTR2JrOVF2NW93eThyeHhyZUFCbmxUNi9sbjFwbVl2cE1OeDRtbWFHNWEvREFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDgwMjgyCWZpbGU6RXF1aW5vaWFfMC4yLjVfeDY0LXNldHVwLmV4ZQpBc0FGU3ZERFV5NzhKMWF0SnlSemNrK2YyMDlFa3Vnd2E4VXQwck9NeDdPLzROalIrMVBSNFpzeEdZWnR4Y2lDdlV5L3VlUlIwTjNqOTRjWVJzVHlCdz09Cg==",
+                                             "url":  "https://github.com/mentanole/equinoia.com/releases/download/v0.2.5/Equinoia_0.2.5_x64-setup.exe"
                                          }
                   }
 }
