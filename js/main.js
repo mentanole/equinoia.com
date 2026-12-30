@@ -211,9 +211,11 @@ document.querySelectorAll('.faq-item').forEach(item => {
   });
 });
 
-// Direct installer download: point the download links at the latest
-// installer from updates/latest.json (the same manifest the in-app updater
-// reads). If this fails, the links keep their href: the GitHub releases page
+// Direct installer download: take the latest version from updates/latest.json
+// (the same manifest the in-app updater reads) and point the download links at
+// Equinoia-Setup-<version>.exe from that release. The manifest's own url is the
+// plain NSIS installer, meant only for the updater. If this fails, the links
+// keep their href: the GitHub releases page
 // or, for the header and hero buttons, the #download card. Those buttons also
 // keep scrolling to the card on phones and Macs, which cannot run the installer.
 const downloadLinks = document.querySelectorAll('[data-download]');
@@ -222,14 +224,14 @@ if (downloadLinks.length) {
   fetch('updates/latest.json', { cache: 'no-cache' })
     .then((res) => (res.ok ? res.json() : Promise.reject(res.status)))
     .then((manifest) => {
-      const url = manifest?.platforms?.['windows-x86_64']?.url;
-      if (typeof url !== 'string' || !url.startsWith(RELEASE_PREFIX)) return;
-      const version = /^\d+(\.\d+)*$/.test(manifest.version) ? manifest.version : '';
+      const version = manifest?.version;
+      if (typeof version !== 'string' || !/^\d+(\.\d+)*$/.test(version)) return;
+      const url = `${RELEASE_PREFIX}v${version}/Equinoia-Setup-${version}.exe`;
       const onWindows = navigator.userAgent.includes('Windows');
       downloadLinks.forEach((a) => {
         if (!onWindows && a.getAttribute('href') === '#download') return;
         a.href = url;
-        if (version && a.dataset.downloadLabel) {
+        if (a.dataset.downloadLabel) {
           a.textContent = `${a.dataset.downloadLabel} · v${version}`;
         }
       });
