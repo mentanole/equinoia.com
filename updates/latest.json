@@ -1,11 +1,11 @@
 {
-    "version":  "0.2.6",
-    "notes":  "Fixed: Added in 7 Days showed the whole library, it now goes by the date each item was added. Fixed: the taskbar icon could keep a black background.",
-    "pub_date":  "2026-12-30T23:39:18Z",
+    "version":  "0.2.7",
+    "notes":  "Creative Studio has a new look, notes, layers, selecting several items at once and undo for every change. Each library now has its own canvas. Folder changes can be undone, Esc closes every dialog, and several bugs are fixed.",
+    "pub_date":  "2026-12-31T11:53:30Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMEtpT08yOFQ3K2M4dWJJWmxPYm1sZDRJOWdCNUtpbUpJRlU5UWpJN1hMcGVkV1Zhb2xpb2VwMUxwOTNrbk1Jc3R5eHhDSWIvV0JwUTR6RG13RzZucThCYTVsNkVod3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjczOTU4CWZpbGU6RXF1aW5vaWFfMC4yLjZfeDY0LXNldHVwLmV4ZQpJZ2MvZXo5UCs0OEg3ZzJCejMyL1NPWUhabzBkT01ROUs3bXF1SEdua2VpYllYN0xwdXdGdFRTbU01QThSdnlHOEJHcjl0SDRKeFpRcjQ3dkMxMDJCUT09Cg==",
-                                             "url":  "https://github.com/mentanole/equinoia.com/releases/download/v0.2.6/Equinoia_0.2.6_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMEtpT08yOFQ3K1lneGFjRHRxbkZBVkwwbEo0QkNWYmtOQVBEUDNKck9HajV2NVJWOEdBMVNRMlVKQXh6TUVYaHFTK1RFZkpmNHdIbVpGQ1ZKOGQ3cHdqa2xaaWNvM2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzE4MDEwCWZpbGU6RXF1aW5vaWFfMC4yLjdfeDY0LXNldHVwLmV4ZQpkZi9CRW9aTS9EdWg1WDJwbkQ5OHdPblF2YlZiKzRFNUxpQ0tKUm45eDBzNW9pWXpqTTNGV1pzU3FnRklOODNkM2lZMThZb0FjZTh1bHdHcTFRMHZDZz09Cg==",
+                                             "url":  "https://github.com/mentanole/equinoia.com/releases/download/v0.2.7/Equinoia_0.2.7_x64-setup.exe"
                                          }
                   }
 }
