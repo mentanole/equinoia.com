@@ -1,11 +1,11 @@
 {
-    "version":  "0.2.7",
-    "notes":  "Creative Studio has a new look, notes, layers, selecting several items at once and undo for every change. Each library now has its own canvas. Folder changes can be undone, Esc closes every dialog, and several bugs are fixed.",
-    "pub_date":  "2026-12-31T11:53:30Z",
+    "version":  "0.2.8",
+    "notes":  "Works with browser extension 3.3: saving a streamed video shows a frame around it, press Enter to record it from start to end. The sidebar is more compact, and smart collections no longer disappear when there are many folders.",
+    "pub_date":  "2027-01-01T01:30:30Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMEtpT08yOFQ3K1lneGFjRHRxbkZBVkwwbEo0QkNWYmtOQVBEUDNKck9HajV2NVJWOEdBMVNRMlVKQXh6TUVYaHFTK1RFZkpmNHdIbVpGQ1ZKOGQ3cHdqa2xaaWNvM2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzE4MDEwCWZpbGU6RXF1aW5vaWFfMC4yLjdfeDY0LXNldHVwLmV4ZQpkZi9CRW9aTS9EdWg1WDJwbkQ5OHdPblF2YlZiKzRFNUxpQ0tKUm45eDBzNW9pWXpqTTNGV1pzU3FnRklOODNkM2lZMThZb0FjZTh1bHdHcTFRMHZDZz09Cg==",
-                                             "url":  "https://github.com/mentanole/equinoia.com/releases/download/v0.2.7/Equinoia_0.2.7_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRMEtpT08yOFQ3K1VqUnRmZE9nVEc5T1ErakpVVnNWczJhSk1jSFVwVDBTM3VjbDdVSFdYaFFsM2NGRkZ0bE9yQkIzcGwwcUpxTVlOMmRDS2dMMk1rWmhSeXU4NGxIcGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzY3MDMwCWZpbGU6RXF1aW5vaWFfMC4yLjhfeDY0LXNldHVwLmV4ZQpRMXMxVGVoK2pIMldGdkxXaVlEc0RnblcvR1ZjZ3B2Mk83R2dxUVhLcGh6eGVLdWZnak1nbHBoaUVBUDdyME05OU9jSFB0cVRKOHd2QUV1M2FQTHdBQT09Cg==",
+                                             "url":  "https://github.com/mentanole/equinoia.com/releases/download/v0.2.8/Equinoia_0.2.8_x64-setup.exe"
                                          }
                   }
 }
